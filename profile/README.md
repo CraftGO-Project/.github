@@ -8,7 +8,13 @@
 <p align="center"><b>여러 마인크래프트 서버를 하나로 묶는 Go 기반 서버 인프라</b><br>
 중앙 서버 하나가 마크 서버·프록시·DB·Redis·모듈을 관리하고, 웹패널에서 전부 다룹니다.</p>
 
-<p align="center">Minecraft 1.21.11 · Paper / Folia · Go · Kotlin</p>
+<p align="center">
+  <a href="https://minecraft.wiki/w/Java_Edition_1.21.11"><img src="assets/chips/minecraft.svg" alt="Minecraft 1.21.11" height="28"></a>
+  <a href="https://papermc.io/software/paper"><img src="assets/chips/paper.svg" alt="Paper" height="28"></a>
+  <a href="https://papermc.io/software/folia"><img src="assets/chips/folia.svg" alt="Folia" height="28"></a>
+  <a href="https://go.dev"><img src="assets/chips/go.svg" alt="Go" height="28"></a>
+  <a href="https://kotlinlang.org"><img src="assets/chips/kotlin.svg" alt="Kotlin" height="28"></a>
+</p>
 
 ---
 
