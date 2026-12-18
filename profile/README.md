@@ -20,13 +20,13 @@
 
 ### 무엇으로 이루어져 있나요
 
-#### 📚 문서
+#### 문서
 
 | | |
 |:--|:--|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/Docs-dark.svg"><img src="assets/Docs.svg" alt="Docs" height="44"></picture> | CraftGO 전체 설계도예요. 무엇을 왜 그렇게 정했는지(결정 기록), 기능별 명세, 로고·색 같은 브랜드 규칙이 모여 있어요. 처음이라면 여기부터 보면 돼요. |
 
-#### 🧱 기반
+#### 기반
 
 모든 서버와 모듈이 올라서는 바닥이에요.
 
@@ -37,13 +37,13 @@
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/CDK-dark.svg"><img src="assets/CDK.svg" alt="CDK" height="44"></picture> | Go로 모듈을 만들 때 가져다 쓰는 개발 도구 모음이에요. 플레이어에게 메시지 보내기, 이벤트 받기, 웹패널 탭 만들기를 몇 줄로 할 수 있어요. 숫자 5는 CoreServer와 맞물리는 버전이에요. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ScriptSDK-dark.svg"><img src="assets/ScriptSDK.svg" alt="ScriptSDK" height="44"></picture> | 웹패널에서 Python이나 JS로 게임 스크립트를 짤 때 쓰는 도구예요. "누가 들어오면 인사하기"처럼 게임 이벤트를 받아 행동을 시킬 수 있어요. |
 
-#### 🧩 템플릿
+#### 템플릿
 
 | | |
 |:--|:--|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ModuleTemplate-dark.svg"><img src="assets/ModuleTemplate.svg" alt="ModuleTemplate" height="44"></picture> | 새 모듈을 시작하는 빈 틀이에요. Use this template를 누르고 이름만 정하면, 이름과 로고까지 바뀐 모듈이 바로 준비돼요. |
 
-#### 🎮 모듈
+#### 모듈
 
 게임 기능은 전부 모듈이에요. CoreServer에 넣으면 모든 서버에 알아서 깔려요.
 
@@ -54,7 +54,7 @@
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/InventoryCore-dark.svg"><img src="assets/InventoryCore.svg" alt="InventoryCore" height="44"></picture> | 인벤토리를 맡아요. 서버를 옮겨도 가방이 그대로 따라오고, 자동으로 저장해 두었다가 문제가 생기면 예전 상태로 되돌려요. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/TextCore-dark.svg"><img src="assets/TextCore.svg" alt="TextCore" height="44"></picture> | 채팅을 맡을 모듈이에요. 채팅 채널, 닉네임, 이름 앞 칭호, 머리 위 이름표를 다뤄요. 아직 준비 중이에요. |
 
-#### 🛠 도구
+#### 도구
 
 | | |
 |:--|:--|
