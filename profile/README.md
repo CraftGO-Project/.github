@@ -20,7 +20,7 @@
 
 ### 무엇으로 이루어져 있나요
 
-공개된 레포(CDK, FrameworkAPI)만 로고를 누르면 열려요.
+공개된 레포(CDK, FrameworkAPI, DesignSystem)만 로고를 누르면 열려요.
 
 #### 문서
 
@@ -39,6 +39,7 @@
 | <a href="https://github.com/CraftGO-Project/CraftGO-FrameworkAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/FrameworkAPI-dark.svg"><img src="assets/FrameworkAPI.svg" alt="FrameworkAPI" height="44"></picture></a> | Kotlin으로 마크 서버 쪽 모듈을 만들 때 쓰는 Framework의 공개 API예요. Framework 본체는 비공개이고, 모듈은 이것만 보고 만들면 돼요. 누구나 받을 수 있게 공개돼 있어요. **공개** |
 | <a href="https://github.com/CraftGO-Project/CraftGO-CDK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/CDK-dark.svg"><img src="assets/CDK.svg" alt="CDK" height="44"></picture></a> | Go로 모듈을 만들 때 가져다 쓰는 개발 도구 모음이에요. 플레이어에게 메시지 보내기, 이벤트 받기, 웹패널 탭 만들기를 몇 줄로 할 수 있어요. 숫자 5는 CoreServer와 맞물리는 버전이에요. 누구나 받을 수 있게 공개돼 있어요. **공개** |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ScriptSDK-dark.svg"><img src="assets/ScriptSDK.svg" alt="ScriptSDK" height="44"></picture> | 웹패널에서 Python이나 JS로 게임 스크립트를 짤 때 쓰는 도구예요. "누가 들어오면 인사하기"처럼 게임 이벤트를 받아 행동을 시킬 수 있어요. |
+| <a href="https://github.com/CraftGO-Project/CraftGO-DesignSystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/DesignSystem-dark.svg"><img src="assets/DesignSystem.svg" alt="DesignSystem" height="44"></picture></a> | 웹패널 화면의 디자인 기준이에요. 색, 배치, 탭과 팝업 쓰는 법, 아이콘이 모여 있어서 어느 모듈을 열어도 한 제품처럼 보이게 해 줘요. 누구나 볼 수 있게 공개돼 있어요. **공개** |
 
 #### 템플릿
 
@@ -86,7 +87,8 @@ flowchart LR
 
 기반(CoreServer·Framework·RESR)을 마치고 콘텐츠·권한·인벤토리·재화 모듈을 만들고 있어요.
 CoreServer와 Framework 본체는 비공개예요. 모듈을 만드는 데 쓰는 [CDK](https://github.com/CraftGO-Project/CraftGO-CDK)(Go)와
-[FrameworkAPI](https://github.com/CraftGO-Project/CraftGO-FrameworkAPI)(Kotlin)는 공개돼 있어요.
+[FrameworkAPI](https://github.com/CraftGO-Project/CraftGO-FrameworkAPI)(Kotlin), 화면 디자인 기준인
+[DesignSystem](https://github.com/CraftGO-Project/CraftGO-DesignSystem)은 공개돼 있어요.
 
 ### 라이선스
 
