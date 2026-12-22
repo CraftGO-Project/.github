@@ -92,4 +92,4 @@ CoreServer와 Framework 본체는 비공개예요. 모듈을 만드는 데 쓰�
 
 ### 라이선스
 
-공개 레포는 **CraftGO License**를 따라요. MIT를 바탕으로 하되 CraftGO에서 쓰는 용도로만 쓸 수 있고, 이 코드로 CraftGO가 아닌 다른 생태계를 만들 수 없으며, 이걸 쓰는 프로그램 이름은 `CraftGO-`로 시작해야 해요. 자세한 내용은 각 레포의 LICENSE를 보세요.
+공개 레포는 **CraftGO License**를 따라요. MIT를 바탕으로 하되 CraftGO에서 쓰는 용도로만 쓸 수 있고, 이 코드로 CraftGO가 아닌 다른 생태계를 만들 수 없으며, 이걸 쓰는 프로그램 이름은 `CraftGO-`로 시작해야 해요. 자세한 내용은 각 레포의 LICENSE를 보세요. 비공개 레포는 접근 권한이 없는 사람에게 넘길 수 없는 **CraftGO Private License**를 따라요.
