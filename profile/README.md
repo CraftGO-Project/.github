@@ -64,7 +64,7 @@
 | | |
 |:--|:--|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/AgentBench-dark.svg"><img src="assets/AgentBench.svg" alt="AgentBench" height="44"></picture> | AI와 대화하면서 블록 모델을 만드는 편집기예요. 만든 모델은 바로 ContentCore로 보내 게임에서 쓸 수 있어요. |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/DevEnv-dark.svg"><img src="assets/DevEnv.svg" alt="DevEnv" height="44"></picture> | 자기 컴퓨터에서 CoreServer, 마크 서버, Gate를 한 번에 띄워 시험해 보는 테스트 환경이에요. 지금 준비 중이에요. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/DevEnv-dark.svg"><img src="assets/DevEnv.svg" alt="DevEnv" height="44"></picture> | CraftGO 전체를 내 컴퓨터 한 대에 띄우는 테스트 환경이에요. CoreServer와 마크 서버 2대에 PermCore·P&V Core까지 켜진 채로 떠서, 만든 모듈을 바로 올려 볼 수 있어요. |
 
 ### 구조
 
